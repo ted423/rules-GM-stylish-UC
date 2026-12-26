@@ -141,6 +141,7 @@ payload:
   - '+.sonatype.com'
   - '+.avangate.net'
   - '+.fontplus.jp'
+  - '+.notion.com'
 
 # Telegram
   - '+.t.me'
