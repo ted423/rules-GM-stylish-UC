@@ -104,6 +104,8 @@ payload:
   - '+.typora.io'
   - '+.vmware.com'
   - '+.chocolatey.org'
+  - '+.fedorapeople.org'
+  
 ## Linux
   - '+.kernel.org'
   - '+.kde.org'
