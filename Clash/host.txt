@@ -89,7 +89,7 @@ payload:
   - '+.qbittorrent.org'
   - '+.scootersoftware.com'
   - '+.vivaldi.com'
-  - '+.www.qbittorrent.org'
+  - '+.qbittorrent.org'
   - '+.winget.run'
   - '+.codecguide.com'
   - '+.filezilla-project.org'
